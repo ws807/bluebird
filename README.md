@@ -3,7 +3,7 @@
          title="Promises/A+ 1.1 compliant" align="right" />
 </a>
 
-Test 7
+Test 8
 
 [![Build Status](https://travis-ci.org/petkaantonov/bluebird.svg?branch=master)](https://travis-ci.org/petkaantonov/bluebird)
 [![coverage-98%](https://img.shields.io/badge/coverage-98%25-brightgreen.svg?style=flat)](http://petkaantonov.github.io/bluebird/coverage/debug/index.html)
